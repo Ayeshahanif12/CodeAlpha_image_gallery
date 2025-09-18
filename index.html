@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modern Image Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>My Gallery</h1>
+    <button id="theme-toggle">🌙</button>
+  </header>
+
+  <main class="gallery">
+    <div class="gallery-item"><img src="https://picsum.photos/id/1015/600/400" alt="Mountain"></div>
+    <div class="gallery-item"><img src="https://picsum.photos/id/1016/600/400" alt="River"></div>
+    <div class="gallery-item"><img src="https://picsum.photos/id/1025/600/400" alt="Dog"></div>
+    <div class="gallery-item"><img src="https://picsum.photos/id/1035/600/400" alt="Forest"></div>
+    <div class="gallery-item"><img src="https://picsum.photos/id/1043/600/400" alt="Bridge"></div>
+    <div class="gallery-item"><img src="https://picsum.photos/id/1052/600/400" alt="Beach"></div>
+  </main>
+
+  <!-- Image Modal -->
+  <div id="modal" class="modal">
+    <span class="close">&times;</span>
+    <span class="prev">&#10094;</span>
+    <span class="next">&#10095;</span>
+    <img class="modal-content" id="modal-img" alt="Preview">
+    <div id="caption"></div>
+    <div id="counter"></div>
+  </div>
+
+  <footer>
+    <p>© 2025 Ayesha | Frontend Showcase</p>
+  </footer>
+
+  <script src="gallery.js"></script>
+</body>
+</html>
